@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="fr-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>
+/* GitHub Pages sert cette page à n'importe quelle profondeur d'URL :
+   on ramène les liens relatifs à la racine du dépôt. */
+(function () {
+  var root = "/website-lookseego-v2/";
+  if (location.pathname.indexOf(root) === 0) { var b = document.createElement("base"); b.href = root; document.head.appendChild(b); }
+  document.documentElement.classList.add("js");
+  /* feuille de style ajoutée après le <base> : pas de requête préchargée vers un mauvais chemin */
+  var l = document.createElement("link"); l.rel = "stylesheet"; l.href = "assets/css/v2.css"; document.head.appendChild(l);
+})();
+</script>
+<title>Page introuvable · LookSeeGo</title>
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#D0103A">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23D0103A'/%3E%3Cpath d='M32 12l5.9 12.6 13.8 1.6-10.2 9.4 2.7 13.6L32 42.4l-12.2 6.8 2.7-13.6-10.2-9.4 13.8-1.6z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;700&family=Fredoka:wght@500;600;700&family=Zilla+Slab:ital,wght@1,600&display=swap">
+<noscript><link rel="stylesheet" href="assets/css/v2.css"></noscript>
+<style>
+.perdu { min-height: calc(100vh - 74px); min-height: calc(100svh - 74px); }
+.perdu .split__blanc { display: flex; flex-direction: column; justify-content: center; }
+.perdu h1 { margin-top: 14px; font-size: clamp(2.5rem, 6vw, 4.75rem); }
+.perdu .lead { margin-top: 20px; }
+.perdu .btns { margin-top: 30px; }
+.perdu .split__rouge { display: grid; place-items: center; }
+.code { --rot: -6deg; font-size: clamp(5rem, 16vw, 11rem); line-height: .9; padding: .12em .3em .16em; border-radius: .22em; color: var(--rouge); box-shadow: 10px 10px 0 var(--noir); letter-spacing: -.03em; }
+</style>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="LookSeeGo, retour à l'accueil">
+      <svg viewBox="0 0 251.6 279.8" aria-hidden="true" focusable="false"><use href="assets/logo.svg#logo"/></svg>
+      <span>LookSee<b>Go</b></span>
+    </a>
+  </div>
+</header>
+<main id="contenu" class="perdu split">
+  <div class="split__blanc">
+    <p class="surtitre">Erreur 404</p>
+    <h1>Oups&nbsp;! Page perdue dans le cortège.</h1>
+    <p class="lead">Cette page a dû suivre une autre fanfare. Pas de panique&nbsp;: la LookSeeTeam t'attend juste ici.</p>
+    <p class="btns">
+      <a class="btn btn--rouge" href="./">Retour à l'accueil</a>
+      <a class="btn" href="./agenda/">Voir l'agenda</a>
+    </p>
+  </div>
+  <div class="split__rouge" aria-hidden="true">
+    <p class="sticker code">404</p>
+  </div>
+</main>
+</body>
+</html>

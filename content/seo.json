@@ -1,0 +1,224 @@
+{
+  "_notes": [
+    "Espaces avant ; : ! ? et dans les « » écrites comme des espaces normales : à convertir en insécables dans le HTML (pas nécessaire dans les balises <title>/<meta>, où une espace normale passe très bien).",
+    "URL de base utilisée ci-dessous : https://biselxyorick.github.io/website-lookseego-v2/ (prototype). Si le site passe sur un domaine définitif, remplacer partout. [À COMPLÉTER : URL définitive, ex. https://www.lookseego.com/]",
+    "og_image : chemins absolus obligatoires pour Facebook/WhatsApp. Format conseillé 1200 x 630 px.",
+    "Ne jamais mettre de prix, de nombre de spectateurs ni de récompense dans les métadonnées : rien de tout ça n'est dans les faits du brief.",
+    "Le chiffre de concerts n'est pas mis dans les métadonnées (il change) : seules les pages l'affichent, calculé depuis data/dates.txt."
+  ],
+  "site": {
+    "name": "LookSeeGo",
+    "lang": "fr-CH",
+    "locale_og": "fr_CH",
+    "base_url": "https://biselxyorick.github.io/website-lookseego-v2/",
+    "theme_color": "#D0103A"
+  },
+  "pages": {
+    "accueil": {
+      "path": "index.html",
+      "canonical": "https://biselxyorick.github.io/website-lookseego-v2/",
+      "title": "LookSeeGo · Fanfare de rue et street band du Valais",
+      "description": "LookSeeGo, fanfare de rue du Valais : 10 musiciennes et musiciens, plus de 10 ans de feel-good music. Festival, fête, mariage : booke la LookSeeTeam !",
+      "og_title": "LookSeeGo · La fanfare de rue qui fait danser le Valais",
+      "og_description": "10 zikos, des cuivres, des tambours et zéro envie de rester assis. Toi aussi, rejoins la LookSeeTeam !",
+      "og_image": "https://biselxyorick.github.io/website-lookseego-v2/assets/img/shooting/groupe-hangar.jpg",
+      "og_image_alt": "Les dix musiciennes et musiciens de LookSeeGo posent avec leurs instruments dans un grand hangar lumineux.",
+      "og_type": "website",
+      "twitter_card": "summary_large_image",
+      "h1": "LookSeeGo, la fanfare de rue qui fait danser le Valais",
+      "h2_suggeres": [
+        "Monte le son",
+        "Un aperçu, rien qu'un aperçu",
+        "Bienvenue dans la LookSeeTeam",
+        "Ta fête mérite une fanfare"
+      ],
+      "mots_cles": {
+        "principal": "fanfare de rue Valais",
+        "secondaires": [
+          "street band Valais",
+          "street band Suisse romande",
+          "fanfare Valais",
+          "brass band Valais",
+          "fanfare de rue Vaud",
+          "animation musicale festival",
+          "fanfare pour événement",
+          "fanfare mariage Valais",
+          "groupe de musique pour fête de village",
+          "fanfare déambulation"
+        ],
+        "marque": [
+          "LookSeeGo",
+          "Look See Go",
+          "LookSeeGo Street Band",
+          "LookSeeTeam"
+        ],
+        "notes": "« fanfare mariage » : attesté par une date « Mariage · Duillier/VD » (2022) dans data/dates.txt. Placer le principal dans le title, le H1 et le premier paragraphe ; les secondaires sont répartis dans l'accroche, le bandeau booking et les alt d'images."
+      },
+      "jsonld": {
+        "@context": "https://schema.org",
+        "@type": "MusicGroup",
+        "@id": "https://biselxyorick.github.io/website-lookseego-v2/#lookseego",
+        "name": "LookSeeGo",
+        "alternateName": ["Look See Go", "LookSeeGo Street Band"],
+        "description": "Fanfare de rue (street band) basée en Valais, Suisse : 10 musiciennes et musiciens (saxophones, trompettes, trombones, sousaphone, batterie et percussions), compositions maison et reprises, plus de 10 ans de feel-good music.",
+        "url": "https://biselxyorick.github.io/website-lookseego-v2/",
+        "logo": "https://biselxyorick.github.io/website-lookseego-v2/assets/logo.svg",
+        "image": "https://biselxyorick.github.io/website-lookseego-v2/assets/img/shooting/groupe-hangar.jpg",
+        "genre": ["Street band", "Brass band", "Fanfare de rue"],
+        "foundingLocation": {
+          "@type": "Place",
+          "name": "Valais, Suisse",
+          "address": {
+            "@type": "PostalAddress",
+            "addressRegion": "VS",
+            "addressCountry": "CH"
+          }
+        },
+        "address": {
+          "@type": "PostalAddress",
+          "addressRegion": "VS",
+          "addressCountry": "CH"
+        },
+        "areaServed": ["Valais", "Vaud", "Suisse romande"],
+        "email": "info@lookseego.com",
+        "contactPoint": [
+          {
+            "@type": "ContactPoint",
+            "contactType": "general",
+            "email": "info@lookseego.com",
+            "availableLanguage": ["fr"]
+          },
+          {
+            "@type": "ContactPoint",
+            "contactType": "booking",
+            "email": "production@lookseego.com",
+            "telephone": ["+41797886433", "+41794500449"],
+            "availableLanguage": ["fr"]
+          }
+        ],
+        "sameAs": [
+          "https://www.instagram.com/lookseego/",
+          "https://www.facebook.com/LookSeeGoo"
+        ],
+        "album": {
+          "@type": "MusicAlbum",
+          "name": "Street",
+          "albumReleaseType": "https://schema.org/EPRelease",
+          "datePublished": "2025",
+          "byArtist": { "@id": "https://biselxyorick.github.io/website-lookseego-v2/#lookseego" },
+          "track": [
+            { "@type": "MusicRecording", "name": "Africa" },
+            { "@type": "MusicRecording", "name": "Guacamole" },
+            { "@type": "MusicRecording", "name": "Skarona" }
+          ]
+        }
+      }
+    },
+    "agenda": {
+      "path": "agenda/index.html",
+      "canonical": "https://biselxyorick.github.io/website-lookseego-v2/agenda/",
+      "title": "Agenda et concerts · LookSeeGo, fanfare de rue du Valais",
+      "description": "Où joue LookSeeGo ? Les prochains concerts de la fanfare de rue valaisanne, la carte de nos lieux en Valais, Vaud et ailleurs, et nos archives depuis 2016.",
+      "og_title": "L'agenda de LookSeeGo · Où on joue ?",
+      "og_description": "Prochaines dates, carte des concerts et archives depuis 2016. Ne rate aucune secousse de la LookSeeTeam !",
+      "og_image": "https://biselxyorick.github.io/website-lookseego-v2/assets/img/galerie/tessin-cortege.jpg",
+      "og_image_alt": "LookSeeGo en cortège dans une ruelle, entouré par le public.",
+      "og_type": "website",
+      "twitter_card": "summary_large_image",
+      "h1": "L'agenda des concerts de LookSeeGo",
+      "h2_suggeres": [
+        "Prochaine secousse",
+        "La carte des secousses",
+        "À jamais dans nos cœurs…",
+        "Ta date dans cet agenda ?"
+      ],
+      "mots_cles": {
+        "principal": "concert fanfare Valais",
+        "secondaires": [
+          "agenda LookSeeGo",
+          "concerts LookSeeGo",
+          "prochain concert street band Valais",
+          "fanfare de rue Vaud",
+          "street band Suisse romande concerts",
+          "fanfare Les Diablerets Musique et Neige",
+          "animation musicale festival Valais"
+        ],
+        "notes": "Les noms d'événements et de lieux de data/dates.txt (Sion, Crans-Montana, Fully, Les Diablerets…) font la longue traîne : les garder en texte HTML visible (pas seulement dans la carte) pour qu'ils soient indexés."
+      },
+      "jsonld_musicevent_modele": {
+        "_mode_emploi": [
+          "Généré en JS par le développeur : un objet MusicEvent par date À VENIR de data/dates.txt (dates passées : pas nécessaire). Injecter un seul <script type=\"application/ld+json\"> contenant un tableau [ ... ].",
+          "Supprimer toutes les clés commençant par _ avant injection.",
+          "Colonnes dates.txt : 0 date ; 1 date de fin ; 2 événement ; 3 lieu ; 4 lien ; 5 infos."
+        ],
+        "_correspondance": {
+          "name": "colonne 2 (événement), précédée de « LookSeeGo · » ex. « LookSeeGo · Festival « Musique et Neige » »",
+          "startDate": "colonne 0 (AAAA-MM-JJ). Si la colonne 5 contient une heure « 18h15 », écrire AAAA-MM-JJT18:15:00+01:00 (hiver) ou +02:00 (été, heure d'été Europe/Zurich). Sinon la date seule.",
+          "endDate": "colonne 1 si remplie, sinon omettre la clé",
+          "eventStatus": "https://schema.org/EventCancelled si la colonne 2 contient « Annulé », sinon https://schema.org/EventScheduled",
+          "location.name": "partie de la colonne 5 après « · » si elle existe (ex. « Salle des Congrès Claude Nicollier »), sinon la localité",
+          "location.address.addressLocality": "colonne 3 avant « / » (ex. « Les Diablerets »)",
+          "location.address.addressRegion": "colonne 3 après « / » (ex. « VD ») ; s'il n'y a pas de « / » (ex. « Tessin »), mettre la colonne 3 entière ici et omettre addressLocality",
+          "location.geo": "facultatif : latitude/longitude de data/lieux.txt si le lieu y figure",
+          "url": "colonne 4 si remplie, sinon https://biselxyorick.github.io/website-lookseego-v2/agenda/",
+          "description": "colonne 5 si remplie, sinon « Concert de LookSeeGo, fanfare de rue du Valais. »"
+        },
+        "@context": "https://schema.org",
+        "@type": "MusicEvent",
+        "name": "LookSeeGo · {evenement}",
+        "startDate": "{date}",
+        "endDate": "{date_fin}",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "location": {
+          "@type": "Place",
+          "name": "{nom_du_lieu}",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "{localite}",
+            "addressRegion": "{canton}",
+            "addressCountry": "CH"
+          }
+        },
+        "url": "{lien}",
+        "description": "{infos}",
+        "image": "https://biselxyorick.github.io/website-lookseego-v2/assets/img/shooting/groupe-hangar.jpg",
+        "performer": {
+          "@type": "MusicGroup",
+          "@id": "https://biselxyorick.github.io/website-lookseego-v2/#lookseego",
+          "name": "LookSeeGo",
+          "sameAs": [
+            "https://www.instagram.com/lookseego/",
+            "https://www.facebook.com/LookSeeGoo"
+          ]
+        }
+      },
+      "jsonld_musicevent_exemple_rempli": {
+        "@context": "https://schema.org",
+        "@type": "MusicEvent",
+        "name": "LookSeeGo · Festival « Musique et Neige »",
+        "startDate": "2027-01-01T18:15:00+01:00",
+        "eventStatus": "https://schema.org/EventScheduled",
+        "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+        "location": {
+          "@type": "Place",
+          "name": "Salle des Congrès Claude Nicollier",
+          "address": {
+            "@type": "PostalAddress",
+            "addressLocality": "Les Diablerets",
+            "addressRegion": "VD",
+            "addressCountry": "CH"
+          }
+        },
+        "url": "https://www.musique-et-neige.ch/",
+        "description": "Vendredi 18h15 · Salle des Congrès Claude Nicollier",
+        "image": "https://biselxyorick.github.io/website-lookseego-v2/assets/img/shooting/groupe-hangar.jpg",
+        "performer": {
+          "@type": "MusicGroup",
+          "@id": "https://biselxyorick.github.io/website-lookseego-v2/#lookseego",
+          "name": "LookSeeGo"
+        }
+      }
+    }
+  }
+}

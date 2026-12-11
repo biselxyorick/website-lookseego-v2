@@ -1,0 +1,487 @@
+<!DOCTYPE html>
+<html lang="fr-CH">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script>document.documentElement.classList.add("js");</script>
+<title>LookSeeGo · Fanfare de rue et street band du Valais</title>
+<meta name="description" content="LookSeeGo, fanfare de rue du Valais&nbsp;: 10 musiciennes et musiciens, plus de 10 ans de feel-good music. Festival, fête, mariage&nbsp;: booke la LookSeeTeam&nbsp;!">
+<link rel="canonical" href="https://biselxyorick.github.io/website-lookseego-v2/">
+<meta name="theme-color" content="#D0103A">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LookSeeGo">
+<meta property="og:locale" content="fr_CH">
+<meta property="og:url" content="https://biselxyorick.github.io/website-lookseego-v2/">
+<meta property="og:title" content="LookSeeGo · La fanfare de rue qui fait danser le Valais">
+<meta property="og:description" content="10 zikos, des cuivres, des tambours et zéro envie de rester assis. Toi aussi, rejoins la LookSeeTeam&nbsp;!">
+<meta property="og:image" content="https://biselxyorick.github.io/website-lookseego-v2/assets/img/shooting/groupe-hangar.jpg">
+<meta property="og:image:alt" content="Les dix musiciennes et musiciens de LookSeeGo posent avec leurs instruments dans un grand hangar lumineux.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%23D0103A'/%3E%3Cpath d='M32 12l5.9 12.6 13.8 1.6-10.2 9.4 2.7 13.6L32 42.4l-12.2 6.8 2.7-13.6-10.2-9.4 13.8-1.6z' fill='%23fff'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;700&family=Fredoka:wght@500;600;700&family=Zilla+Slab:ital,wght@1,600&display=swap">
+<link rel="stylesheet" href="assets/css/v2.css">
+<style>
+/* ================= Accueil ================= */
+
+/* ---------- Hero coupé blanc | rouge ---------- */
+.hero .split__blanc { display: flex; flex-direction: column; justify-content: center; padding-bottom: clamp(120px, 12vw, 170px); }
+.hero .split__rouge { display: flex; align-items: center; padding-bottom: clamp(120px, 12vw, 170px); }
+.hero h1 { margin-top: 18px; }
+.logo-titre { display: block; font-size: clamp(3.5rem, 9vw, 7rem); line-height: .86; letter-spacing: -.035em; }
+.logo-titre .l2 { display: flex; align-items: center; gap: .14em; margin-top: .04em; }
+.logo-titre .go {
+  display: inline-block; background: var(--rouge); color: var(--blanc); border: 3px solid var(--noir); border-radius: .3em;
+  padding: .02em .16em .08em; transform: rotate(-6deg); box-shadow: 6px 6px 0 var(--noir); letter-spacing: -.02em;
+}
+.h1-sous { display: block; font-size: clamp(1.375rem, 2.5vw, 2rem); font-weight: 600; line-height: 1.12; margin-top: .7em; max-width: 19ch; letter-spacing: -.005em; }
+.hero .lead { margin-top: 18px; color: #34322E; }
+.hero .btns { margin-top: 28px; }
+
+.hero-photo { position: relative; width: 100%; margin-left: clamp(-140px, -10vw, -48px); }
+.hero-photo figure { position: relative; transform: rotate(2.5deg); border: 3px solid var(--noir); border-radius: var(--rayon-carte); overflow: hidden; background: var(--noir); box-shadow: 12px 12px 0 var(--noir); }
+.hero-photo img { width: 100%; aspect-ratio: 3 / 2; object-fit: cover; object-position: 50% 60%; }
+.hero-photo .b-ans { position: absolute; top: -34px; right: -6px; width: clamp(108px, 11vw, 138px); --rot: 10deg; font-size: clamp(.95rem, 1.2vw, 1.0625rem); z-index: 2; }
+.hero-photo .b-ans b { display: block; font-size: 2.2em; line-height: .9; color: var(--rouge); }
+.hero-photo .b-lieu { position: absolute; left: 22px; bottom: -22px; --rot: -4deg; z-index: 2; font-size: 1.0625rem; }
+.hero-photo .b-lieu span { color: var(--rouge); }
+@media (max-width: 860px) {
+  .hero .split__blanc { padding-bottom: 48px; }
+  .hero .split__rouge { padding-top: 56px; padding-bottom: 130px; }
+  .logo-titre { font-size: clamp(4rem, 21vw, 6.5rem); }
+  .hero-photo { margin-left: 0; }
+  .hero-photo figure { transform: rotate(1.5deg); box-shadow: 8px 8px 0 var(--noir); }
+}
+
+/* ---------- Prochaine date (chevauche le hero) ---------- */
+.next-zone { position: relative; z-index: 3; margin-top: clamp(-120px, -8vw, -72px); }
+.next-zone .prochaine { transform: rotate(-.6deg); }
+
+/* ---------- Chiffres ---------- */
+.stats { padding: clamp(56px, 8vw, 96px) 0 var(--section); }
+.stats-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: clamp(18px, 2.5vw, 32px); }
+.stat { display: flex; flex-direction: column; padding: 24px 22px 22px; border-radius: 26px; font-family: var(--f-texte); font-weight: 500; font-size: 1.0625rem; line-height: 1.3; }
+.stat b { font-family: var(--f-titre); font-weight: 700; font-size: clamp(3rem, 6vw, 4.75rem); line-height: .95; letter-spacing: -.03em; font-variant-numeric: tabular-nums; margin-bottom: 8px; }
+.stat small { display: block; margin-top: 10px; font-family: var(--f-tampon); font-style: italic; font-weight: 600; font-size: .9375rem; line-height: 1.3; }
+.stat:nth-child(1) { --rot: -2.5deg; }
+.stat:nth-child(2) { --rot: 1.8deg; }
+.stat:nth-child(3) { --rot: -1.5deg; }
+.stat:nth-child(4) { --rot: 2.5deg; }
+.stat.sticker--rouge small { color: var(--blanc); }
+.stat.sticker--noir small { color: var(--rouge-pale); }
+.stat:not(.sticker--rouge):not(.sticker--noir) b { color: var(--rouge); }
+.stat:not(.sticker--rouge):not(.sticker--noir) small { color: var(--gris); }
+@media (max-width: 900px) { .stats-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 400px) { .stat { padding: 18px 16px; } }
+
+/* ---------- Les sons ---------- */
+.sons-tete { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 28px clamp(28px, 5vw, 72px); align-items: center; margin-bottom: clamp(32px, 4vw, 52px); }
+.sons-tete h2 { font-size: clamp(2.75rem, 7vw, 5rem); }
+.sons-tete .lead { margin-top: 16px; max-width: 46ch; }
+.myrtille { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: 14px 18px; align-items: center; max-width: 360px; }
+.myrtille .disque { --rot: -6deg; width: 118px; padding: 12px; background: var(--blanc); }
+.myrtille img { width: 100%; height: auto; aspect-ratio: 1; object-fit: contain; }
+.myrtille figcaption { font-size: 1rem; line-height: 1.4; }
+.myrtille figcaption i { display: block; font-family: var(--f-tampon); font-weight: 600; font-size: 1.0625rem; margin-bottom: 4px; }
+.sons-pied { margin-top: clamp(28px, 4vw, 40px); max-width: 60ch; }
+.sons-pied a { font-weight: 700; color: var(--blanc); }
+@media (max-width: 860px) { .sons-tete { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---------- Teaser ---------- */
+.teaser .wrap { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); gap: clamp(32px, 5vw, 72px); align-items: center; }
+.teaser h2 { margin-top: 12px; }
+.teaser p.txt { margin-top: 18px; max-width: 40ch; }
+.vid { position: relative; aspect-ratio: 16 / 9; border: 3px solid var(--noir); border-radius: var(--rayon-carte); overflow: hidden; box-shadow: 12px 12px 0 var(--rouge); background: var(--noir); }
+.vid-btn { all: unset; box-sizing: border-box; cursor: pointer; position: absolute; inset: 0; display: block; }
+.vid-btn img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
+.vid-btn:hover img { transform: scale(1.03); }
+.vid-btn::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, transparent 50%, rgba(26, 26, 24, .55)); }
+.vid .pl { position: absolute; left: 50%; top: 50%; z-index: 2; width: clamp(76px, 9vw, 104px); aspect-ratio: 1; transform: translate(-50%, -50%); border-radius: 50%;
+           background: var(--rouge); border: 3px solid var(--noir); box-shadow: 5px 5px 0 var(--noir); display: grid; place-items: center; transition: transform .2s, box-shadow .2s; }
+.vid .pl i { width: 0; height: 0; border-left: 28px solid var(--blanc); border-top: 17px solid transparent; border-bottom: 17px solid transparent; margin-left: 7px; }
+.vid-btn:hover .pl { transform: translate(-50%, -50%) scale(1.07); }
+.vid .lbl { position: absolute; left: 18px; bottom: 16px; z-index: 2; }
+.vid-btn:focus-visible { outline: 4px solid var(--rouge); outline-offset: -8px; border-radius: 22px; }
+.vid iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
+.vid-note { margin-top: 22px; font-size: .9375rem; color: var(--gris); }
+@media (max-width: 860px) { .teaser .wrap { grid-template-columns: minmax(0, 1fr); } .vid { box-shadow: 8px 8px 0 var(--rouge); } }
+
+/* ---------- LookSeeTeam ---------- */
+.team .wrap { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 6fr); gap: clamp(40px, 6vw, 88px); align-items: center; }
+.team h2 { margin-top: 12px; }
+.team .txt { margin-top: 20px; max-width: 46ch; }
+.team .btns { margin-top: 28px; align-items: center; }
+.team .ig-note { margin-top: 16px; font-size: 1rem; color: #3D3B37; max-width: 44ch; }
+.team .fb { display: inline-block; padding: 10px 0; font-family: var(--f-titre); font-weight: 600; text-decoration-color: var(--rouge); }
+.collage { display: grid; align-items: start; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: clamp(14px, 2.4vw, 28px); padding: 10px 6px 28px; }
+.polaroid { background: var(--blanc); border: var(--contour); border-radius: 20px; padding: 10px 10px 12px; box-shadow: var(--ombre-petite); transform: rotate(var(--rot, 0deg)); }
+.polaroid img { width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: 12px; }
+.polaroid figcaption { font-family: var(--f-tampon); font-style: italic; font-weight: 600; font-size: .9375rem; margin-top: 8px; padding: 0 4px; line-height: 1.25; }
+.collage .polaroid:nth-child(1) { --rot: -3deg; }
+.collage .polaroid:nth-child(2) { --rot: 2.5deg; margin-top: 34px; }
+.collage .polaroid:nth-child(3) { --rot: 2deg; margin-top: -14px; }
+.collage .polaroid:nth-child(4) { --rot: -2.5deg; margin-top: 20px; }
+@media (max-width: 860px) { .team .wrap { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---------- Tuiles ---------- */
+.tuiles-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: clamp(18px, 2.5vw, 30px); }
+.tuile { display: flex; flex-direction: column; background: var(--blanc); border: var(--contour); border-radius: var(--rayon-carte); overflow: hidden; text-decoration: none; color: var(--noir);
+         box-shadow: 0 0 0 var(--noir); transition: transform .18s ease, box-shadow .18s ease; height: 100%; }
+.tuile:hover { color: var(--noir); transform: translate(-4px, -4px); box-shadow: var(--ombre-sticker); }
+.tuile .img { aspect-ratio: 4 / 3; overflow: hidden; border-bottom: var(--contour); background: var(--rouge-pale); }
+.tuile img { width: 100%; height: 100%; object-fit: cover; transition: transform .5s ease; }
+.tuile:hover img { transform: scale(1.04); }
+.tuile .cap { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 18px 20px 20px; flex: 1; }
+.tuile .cap > span:first-child { min-width: 0; }
+.tuile .cap b { display: block; font-family: var(--f-titre); font-weight: 700; font-size: 1.5rem; line-height: 1.05; }
+.tuile .cap small { display: block; color: var(--gris); font-size: 1rem; line-height: 1.35; margin-top: 4px; }
+.tuile .fl { flex: none; width: 44px; height: 44px; border-radius: 50%; border: var(--contour); display: grid; place-items: center; font-family: var(--f-titre); font-weight: 700; font-size: 1.25rem; background: var(--rouge-pale); transition: background-color .15s, color .15s; }
+.tuile:hover .fl { background: var(--rouge); color: var(--blanc); }
+.tuile-rouge { background-color: var(--rouge); background-image: var(--etoiles); color: var(--blanc); border: var(--contour); border-radius: var(--rayon-carte); padding: clamp(24px, 3vw, 34px); display: flex; flex-direction: column; justify-content: space-between; gap: 22px; }
+.tuile-rouge h3 { font-size: clamp(1.75rem, 3vw, 2.25rem); font-weight: 700; }
+.tuile-rouge p { margin-top: 8px; }
+.tuile-rouge .btns { flex-direction: column; align-items: flex-start; }
+.tuile-rouge a.lien, .tuile-rouge a.lien:hover { color: var(--blanc); font-weight: 700; }
+.tuile-rouge a.lien { display: inline-block; padding: 8px 0; }
+.tuile-rouge :focus-visible { outline-color: var(--blanc); }
+@media (max-width: 960px) { .tuiles-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 600px) {
+  .tuiles-grid { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .tuile { flex-direction: row; }
+  .tuile .img { position: relative; aspect-ratio: auto; width: 38%; flex: none; border-bottom: 0; border-right: var(--contour); min-height: 120px; }
+  .tuile .img img { position: absolute; inset: 0; }
+  .tuile .cap { padding: 14px 14px 14px 16px; }
+  .tuile .cap b { font-size: 1.3125rem; }
+  .tuile .cap small { font-size: .9375rem; }
+  .tuile .fl { width: 38px; height: 38px; font-size: 1.0625rem; }
+}
+@media (max-width: 400px) { .tuile .cap b { font-size: 1.1875rem; } .tuile .cap { gap: 8px; padding-right: 12px; } }
+
+/* ---------- Booking ---------- */
+.booking .split__rouge h2 { margin-top: 12px; font-size: clamp(2.25rem, 5.5vw, 4rem); }
+.booking .split__rouge p.txt { margin-top: 20px; max-width: 44ch; font-size: 1.125rem; }
+.booking .split__rouge .btns { margin-top: 30px; }
+.booking .split__blanc { display: flex; align-items: center; }
+.contact-carte { width: 100%; padding: clamp(24px, 3vw, 36px); transform: rotate(1.2deg); }
+.contact-carte h3 { font-size: 1.5rem; }
+.contact-carte dl { margin-top: 18px; display: grid; gap: 8px; }
+.contact-carte dt { font-family: var(--f-tampon); font-style: italic; font-weight: 600; color: var(--rouge); font-size: 1.0625rem; }
+.contact-carte dd { font-weight: 700; font-size: 1.125rem; overflow-wrap: anywhere; }
+.contact-carte dd a { display: inline-block; padding: 8px 0; text-decoration-color: var(--rouge); }
+.contact-carte .tels { display: flex; flex-wrap: wrap; gap: 4px 18px; }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MusicGroup",
+  "@id": "https://biselxyorick.github.io/website-lookseego-v2/#lookseego",
+  "name": "LookSeeGo",
+  "alternateName": ["Look See Go", "LookSeeGo Street Band"],
+  "description": "Fanfare de rue (street band) basée en Valais, Suisse : 10 musiciennes et musiciens (saxophones, trompettes, trombones, sousaphone, batterie et percussions), compositions maison et reprises, plus de 10 ans de feel-good music.",
+  "url": "https://biselxyorick.github.io/website-lookseego-v2/",
+  "logo": "https://biselxyorick.github.io/website-lookseego-v2/assets/logo.svg",
+  "image": "https://biselxyorick.github.io/website-lookseego-v2/assets/img/shooting/groupe-hangar.jpg",
+  "genre": ["Street band", "Brass band", "Fanfare de rue"],
+  "foundingLocation": { "@type": "Place", "name": "Valais, Suisse", "address": { "@type": "PostalAddress", "addressRegion": "VS", "addressCountry": "CH" } },
+  "address": { "@type": "PostalAddress", "addressRegion": "VS", "addressCountry": "CH" },
+  "areaServed": ["Valais", "Vaud", "Suisse romande"],
+  "email": "info@lookseego.com",
+  "contactPoint": [
+    { "@type": "ContactPoint", "contactType": "general", "email": "info@lookseego.com", "availableLanguage": ["fr"] },
+    { "@type": "ContactPoint", "contactType": "booking", "email": "production@lookseego.com", "telephone": ["+41797886433", "+41794500449"], "availableLanguage": ["fr"] }
+  ],
+  "sameAs": ["https://www.instagram.com/lookseego/", "https://www.facebook.com/LookSeeGoo"],
+  "album": {
+    "@type": "MusicAlbum",
+    "name": "Street",
+    "albumReleaseType": "https://schema.org/EPRelease",
+    "datePublished": "2025",
+    "byArtist": { "@id": "https://biselxyorick.github.io/website-lookseego-v2/#lookseego" },
+    "track": [
+      { "@type": "MusicRecording", "name": "Africa" },
+      { "@type": "MusicRecording", "name": "Guacamole" },
+      { "@type": "MusicRecording", "name": "Skarona" }
+    ]
+  }
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#contenu">Aller au contenu</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="LookSeeGo, retour à l'accueil">
+      <svg viewBox="0 0 251.6 279.8" aria-hidden="true" focusable="false"><use href="assets/logo.svg#logo"/></svg>
+      <span>LookSee<b>Go</b></span>
+    </a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu"><span class="burger" aria-hidden="true"></span><span class="menu-lbl">Menu</span></button>
+    <nav class="nav" id="menu" aria-label="Navigation principale">
+      <ul>
+        <li><a href="./" aria-current="page">Accueil</a></li>
+        <li><a href="https://biselxyorick.github.io/lookseego-festivals/site/lookseequoi/">LookSeeQuoi?</a></li>
+        <li><a href="https://biselxyorick.github.io/lookseego-festivals/site/les-sons/">Les Sons</a></li>
+        <li><a href="https://biselxyorick.github.io/lookseego-festivals/site/les-zikos/">Les Zikos</a></li>
+        <li><a href="agenda/">L'agenda</a></li>
+        <li><a href="https://biselxyorick.github.io/lookseego-festivals/site/en-images/">En images</a></li>
+        <li><a href="https://biselxyorick.github.io/lookseego-festivals/site/contact/">Contact</a></li>
+        <li class="nav-sep" aria-hidden="true"></li>
+        <li><a class="nav-pro" href="https://biselxyorick.github.io/lookseego-festivals/site/festivals/">Espace pro</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="contenu">
+
+  <!-- ===== Hero ===== -->
+  <section class="hero split" aria-labelledby="titre">
+    <div class="split__blanc">
+      <p class="surtitre">Street band · Valais</p>
+      <h1 id="titre">
+        <span class="sr-only">LookSeeGo, la fanfare de rue qui fait danser le Valais</span>
+        <span aria-hidden="true">
+          <span class="logo-titre"><span class="l1">Look</span><span class="l2">See <span class="go">Go</span></span></span>
+          <span class="h1-sous">La fanfare de rue qui fait danser le Valais</span>
+        </span>
+      </h1>
+      <p class="lead">10 musiciennes et musiciens, des cuivres, des saxos, des tambours et zéro envie de rester assis. Ça fait plus de 10 ans qu'on transforme les rues en piste de danse. Et toi, tu viens avec nous&nbsp;?</p>
+      <p class="btns">
+        <a class="btn btn--rouge" href="#sons"><span class="ico-play" aria-hidden="true"></span>Monte le son</a>
+        <a class="btn" href="#booking">Booke la LookSeeTeam</a>
+      </p>
+    </div>
+    <div class="split__rouge">
+      <div class="hero-photo">
+        <figure>
+          <img src="assets/img/shooting/groupe-hangar.jpg"
+               srcset="assets/img/shooting/groupe-hangar-petit.jpg 900w, assets/img/shooting/groupe-hangar.jpg 2000w"
+               sizes="(max-width: 860px) 92vw, 50vw" width="2000" height="1333" fetchpriority="high"
+               alt="Les dix musiciennes et musiciens de LookSeeGo posent avec leurs instruments (trompettes, saxophones, trombone, sousaphone, batterie) dans un grand hangar lumineux.">
+        </figure>
+        <p class="sticker sticker--rond b-ans" aria-hidden="true"><span><b>10+</b>ans de feel-good music</span></p>
+        <p class="sticker b-lieu">Valais <span aria-hidden="true">★</span> Vaud <span aria-hidden="true">★</span> et plus loin</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Prochaine date ===== -->
+  <section class="next-zone" aria-label="Prochain rendez-vous">
+    <div class="wrap">
+      <div class="prochaine carte" id="prochaine" aria-live="polite">
+        <p class="vide">On cherche notre prochaine date…</p>
+        <noscript><p class="vide">Toutes nos dates sont sur la page <a href="agenda/">L'agenda</a>.</p></noscript>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Chiffres ===== -->
+  <section class="stats" aria-labelledby="t-chiffres">
+    <div class="wrap">
+      <h2 id="t-chiffres" class="sr-only">LookSeeGo en chiffres</h2>
+      <ul class="stats-grid">
+        <li class="stat sticker sticker--rouge"><b data-count="concerts">–</b><span>concerts depuis <span id="depuis">2016</span></span><small>Et le compteur tourne encore.</small></li>
+        <li class="stat sticker"><b data-count="lieux">–</b><span>lieux secoués, du Léman au Tessin</span></li>
+        <li class="stat sticker sticker--pale"><b>10</b><span>musiciennes et musiciens</span><small>Des beaux, des moins beaux, des jeunes, des moins jeunes, mais que des forts.</small></li>
+        <li class="stat sticker sticker--noir"><b>10+</b><span>ans de feel-good music</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== Les sons ===== -->
+  <section class="sons band--rouge section" id="sons" aria-labelledby="t-sons">
+    <div class="wrap">
+      <div class="sons-tete">
+        <div>
+          <p class="surtitre">EP «&nbsp;Street&nbsp;» · 2025</p>
+          <h2 id="t-sons">Monte le son</h2>
+          <p class="lead">Trois compos maison, tout droit sorties de notre EP «&nbsp;Street&nbsp;» (2025)&nbsp;: Africa, Guacamole et Skarona. Volume conseillé&nbsp;: celui qui fait toquer les voisins au plafond.</p>
+        </div>
+        <figure class="myrtille">
+          <span class="disque sticker sticker--rond"><img src="assets/img/myrtille.png" width="300" height="300" alt="Une myrtille, toute seule." loading="lazy"></span>
+          <figcaption><i>Fig. 1&nbsp;: Une myrtille</i>Ces trois morceaux, c'est une myrtille. Le buffet entier, c'est en live.</figcaption>
+        </figure>
+      </div>
+      <div data-sons="compos" data-base="assets/sons/"></div>
+      <p class="sons-pied">Envie de nous entendre parler (oui, ça arrive)&nbsp;? Notre interview «&nbsp;Attends j't'explique&nbsp;» sur Radio Chablais t'attend sur la page <a href="https://biselxyorick.github.io/lookseego-festivals/site/les-sons/">Les Sons</a>.</p>
+    </div>
+  </section>
+
+  <!-- ===== Teaser ===== -->
+  <section class="teaser section" aria-labelledby="t-teaser">
+    <div class="wrap">
+      <div>
+        <p class="surtitre">Teaser 2024</p>
+        <h2 id="t-teaser">Un aperçu, rien qu'un aperçu</h2>
+        <p class="txt">Notre teaser 2024, c'est un grain de sable au milieu du désert. Un cervelas dans une halle des fêtes. Bref, un tout petit bout de ce qui t'attend en vrai.</p>
+      </div>
+      <div>
+        <div class="vid" id="vid">
+          <button class="vid-btn" type="button" aria-label="Lire le teaser 2024 de LookSeeGo">
+            <img src="assets/img/shooting/groupe-arches-petit.jpg" srcset="assets/img/shooting/groupe-arches-petit.jpg 900w, assets/img/shooting/groupe-arches.jpg 2000w"
+                 sizes="(max-width: 860px) 92vw, 56vw" alt="" loading="lazy" width="900" height="600">
+            <span class="pl" aria-hidden="true"><i></i></span>
+            <span class="lbl pastille" aria-hidden="true">Lancer le teaser</span>
+          </button>
+        </div>
+        <p class="vid-note">La vidéo se charge depuis YouTube (mode sans cookies) seulement quand tu cliques.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== LookSeeTeam ===== -->
+  <section class="team band--pale section" aria-labelledby="t-team">
+    <div class="wrap">
+      <div>
+        <p class="surtitre">Toi aussi</p>
+        <h2 id="t-team">Bienvenue dans la LookSeeTeam</h2>
+        <p class="txt">La LookSeeTeam, c'est nous dix… et toi. Celles et ceux qui dansent au premier rang, qui chantent faux mais fort, qui nous suivent d'une fête de village à un festival. Sans toi, on serait juste dix personnes avec des instruments au milieu de la rue. Un peu bizarre, avoue.</p>
+        <p class="btns">
+          <a class="btn btn--rouge" href="https://www.instagram.com/lookseego/" rel="noopener" target="_blank">Suis-nous sur Instagram<span class="sr-only"> (nouvel onglet)</span></a>
+          <a class="fb" href="https://www.facebook.com/LookSeeGoo" rel="noopener" target="_blank">Et on est aussi sur Facebook <span aria-hidden="true">→</span><span class="sr-only"> (nouvel onglet)</span></a>
+        </p>
+        <p class="ig-note">Coulisses, vidéos de concerts et prochaines dates&nbsp;: tout passe par @lookseego. Tu nous as filmés&nbsp;? Tague-nous, on adore se revoir.</p>
+      </div>
+      <div class="collage">
+        <figure class="polaroid"><img src="assets/img/galerie/live-danse-arbres-petit.jpg" width="900" height="600" loading="lazy" alt="Sous les arbres, une foule danse en cercle autour des musiciens de LookSeeGo."></figure>
+        <figure class="polaroid"><img src="assets/img/galerie/live-bar-petit.jpg" width="900" height="600" loading="lazy" alt="Devant un chalet-bar, le public lève les bras pendant qu'un trombone de LookSeeGo joue au milieu de la foule."></figure>
+        <figure class="polaroid"><img src="assets/img/galerie/live-rue-sousaphone-petit.jpg" width="900" height="600" loading="lazy" alt="LookSeeGo joue dans une rue de village, le sousaphone siglé du logo au centre, devant les stands d'un marché."></figure>
+        <figure class="polaroid"><img src="assets/img/galerie/live-quai-petit.jpg" width="900" height="600" loading="lazy" alt="Sur un quai au bord du lac, le public attablé et debout écoute LookSeeGo, montagnes en arrière-plan."><figcaption>Fig. 2&nbsp;: la LookSeeTeam</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== Tuiles ===== -->
+  <section class="tuiles section" aria-labelledby="t-tuiles">
+    <div class="wrap">
+      <div class="bloc-tete">
+        <div><p class="surtitre">Fais le tour</p><h2 id="t-tuiles">Entre, c'est ouvert</h2></div>
+      </div>
+      <ul class="tuiles-grid">
+        <li><a class="tuile" href="https://biselxyorick.github.io/lookseego-festivals/site/lookseequoi/"><span class="img"><img src="assets/img/shooting/groupe-hangar-2-petit.jpg" width="900" height="600" loading="lazy" alt="" style="object-position: 50% 60%"></span><span class="cap"><span><b>LookSeeQuoi?</b><small>Un street band, c'est quoi au juste&nbsp;?</small></span><span class="fl" aria-hidden="true">→</span></span></a></li>
+        <li><a class="tuile" href="https://biselxyorick.github.io/lookseego-festivals/site/les-sons/"><span class="img"><img src="assets/img/shooting/saxophonistes-petit.jpg" width="600" height="900" loading="lazy" alt="" style="object-position: 50% 22%"></span><span class="cap"><span><b>Les Sons</b><small>Nos compos, notre interview radio, une myrtille</small></span><span class="fl" aria-hidden="true">→</span></span></a></li>
+        <li><a class="tuile" href="https://biselxyorick.github.io/lookseego-festivals/site/les-zikos/"><span class="img"><img src="assets/img/shooting/vue-du-dessus-hd-petit.jpg" width="900" height="600" loading="lazy" alt="" style="object-position: 50% 50%"></span><span class="cap"><span><b>Les Zikos</b><small>Qui souffle dans quoi</small></span><span class="fl" aria-hidden="true">→</span></span></a></li>
+        <li><a class="tuile" href="agenda/"><span class="img"><img src="assets/img/galerie/tessin-cortege-petit.jpg" width="900" height="600" loading="lazy" alt="" style="object-position: 50% 45%"></span><span class="cap"><span><b>L'agenda</b><small>Où et quand la prochaine secousse</small></span><span class="fl" aria-hidden="true">→</span></span></a></li>
+        <li><a class="tuile" href="https://biselxyorick.github.io/lookseego-festivals/site/en-images/"><span class="img"><img src="assets/img/galerie/live-saxophones-petit.jpg" width="900" height="600" loading="lazy" alt="" style="object-position: 50% 40%"></span><span class="cap"><span><b>En images</b><small>Nos plus belles secousses</small></span><span class="fl" aria-hidden="true">→</span></span></a></li>
+        <li class="tuile-rouge">
+          <div>
+            <h3>Contact</h3>
+            <p>Un mot, une question, un câlin&nbsp;? <a class="lien" style="white-space: nowrap" href="https://biselxyorick.github.io/lookseego-festivals/site/contact/">Écris-nous</a>.</p>
+          </div>
+          <div>
+            <p>Tu organises&nbsp;? Formules, tarifs et fiche technique&nbsp;:</p>
+            <p class="btns" style="margin-top: 12px"><a class="btn btn--noir" href="https://biselxyorick.github.io/lookseego-festivals/site/festivals/">Espace pro <span class="fl" aria-hidden="true">→</span></a></p>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ===== Booking ===== -->
+  <section class="booking split" id="booking" aria-labelledby="t-booking">
+    <div class="split__rouge">
+      <p class="surtitre">Booking</p>
+      <h2 id="t-booking">Ta fête mérite une fanfare</h2>
+      <p class="txt">Festival, fête de village, marché, mariage ou événement privé&nbsp;: dans la rue ou sur scène, on amène le groove, tu amènes le public. Pour le reste, on s'arrange.</p>
+      <p class="btns">
+        <a class="btn" href="mailto:production@lookseego.com">Booke la LookSeeTeam</a>
+        <a class="btn btn--noir" href="https://biselxyorick.github.io/lookseego-festivals/site/festivals/">Tu es un festival&nbsp;? Espace pro</a>
+      </p>
+    </div>
+    <div class="split__blanc">
+      <div class="contact-carte carte">
+        <h3>On t'écoute</h3>
+        <dl>
+          <div><dt>Festivals et pros</dt><dd><a href="mailto:production@lookseego.com">production@lookseego.com</a></dd></div>
+          <div><dt>Par téléphone</dt><dd class="tels"><a href="tel:+41797886433">+41&nbsp;79&nbsp;788&nbsp;64&nbsp;33</a><a href="tel:+41794500449">+41&nbsp;79&nbsp;450&nbsp;04&nbsp;49</a></dd></div>
+          <div><dt>Pour tout le reste</dt><dd><a href="mailto:info@lookseego.com">info@lookseego.com</a></dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div class="foot-brand">
+        <svg viewBox="0 0 251.6 279.8" aria-hidden="true" focusable="false"><use href="assets/logo.svg#logo"/></svg>
+        <p><b>LookSeeGo</b> Fanfare de rue du Valais. Ici, personne ne reste assis.</p>
+      </div>
+      <nav aria-label="Plan du site">
+        <h2>Le site</h2>
+        <ul class="foot-links">
+          <li><a href="./">Accueil</a></li>
+          <li><a href="https://biselxyorick.github.io/lookseego-festivals/site/lookseequoi/">LookSeeQuoi?</a></li>
+          <li><a href="https://biselxyorick.github.io/lookseego-festivals/site/les-sons/">Les Sons</a></li>
+          <li><a href="https://biselxyorick.github.io/lookseego-festivals/site/les-zikos/">Les Zikos</a></li>
+          <li><a href="agenda/">L'agenda</a></li>
+          <li><a href="https://biselxyorick.github.io/lookseego-festivals/site/en-images/">En images</a></li>
+          <li><a href="https://biselxyorick.github.io/lookseego-festivals/site/contact/">Contact</a></li>
+          <li><a href="https://biselxyorick.github.io/lookseego-festivals/site/festivals/">Espace pro</a></li>
+        </ul>
+      </nav>
+      <div>
+        <h2>Nous écrire</h2>
+        <ul class="foot-links">
+          <li><a href="mailto:info@lookseego.com">info@lookseego.com</a></li>
+          <li><a href="mailto:production@lookseego.com">production@lookseego.com</a></li>
+        </ul>
+        <p class="foot-social">
+          <a href="https://www.instagram.com/lookseego/" rel="noopener" target="_blank">Instagram<span class="sr-only"> (nouvel onglet)</span></a>
+          <a href="https://www.facebook.com/LookSeeGoo" rel="noopener" target="_blank">Facebook<span class="sr-only"> (nouvel onglet)</span></a>
+        </p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <p><span class="etoile" aria-hidden="true">★</span> Street band du Valais depuis 2016</p>
+      <p><a href="https://biselxyorick.github.io/lookseego-festivals/site/">Tu préfères la version noire&nbsp;? Par ici <span aria-hidden="true">→</span></a></p>
+    </div>
+  </div>
+</footer>
+
+<script src="assets/js/lsg.js"></script>
+<script src="assets/sons/sons.js"></script>
+<script src="assets/player.js"></script>
+<script>
+(function () {
+  var L = window.LSG, box = document.getElementById("prochaine");
+
+  L.load("data/").then(function (d) {
+    /* Prochaine date */
+    var up = L.upcoming(d.list);
+    if (!up.length) {
+      box.innerHTML = '<p class="vide">Pas encore de date annoncée. Et si la prochaine, c\'était chez toi&nbsp;? <a href="https://biselxyorick.github.io/lookseego-festivals/site/contact/"><b>Écris-nous</b></a></p>';
+    } else {
+      var rest = up.length - 1;
+      box.innerHTML = L.nextHTML(up[0], { label: "Prochain rendez-vous", todayLabel: "Prochain rendez-vous", todayBadge: "Aujourd'hui !" }) +
+        '<div class="plus"><p>' + (rest > 0 ? "Et " + rest + (rest > 1 ? " autres dates" : " autre date") + " déjà au programme." : "Les prochaines dates arrivent bientôt.") + "</p>" +
+        '<a class="btn btn--rouge-pale" href="agenda/">Tout l\'agenda <span class="fl" aria-hidden="true">→</span></a></div>';
+    }
+    /* Chiffres */
+    var played = L.played(d.list);
+    if (played.length) {
+      var first = played.reduce(function (m, e) { return e.start < m ? e.start : m; }, "9999").slice(0, 4);
+      document.getElementById("depuis").textContent = first;
+      var c = document.querySelector('[data-count="concerts"]');
+      c.setAttribute("aria-label", played.length + " concerts joués depuis " + first);
+      L.countUp(c, played.length);
+    }
+    var nL = L.countPlaces(d.list, d.places);
+    if (nL) L.countUp(document.querySelector('[data-count="lieux"]'), nL);
+  }).catch(function () {
+    box.innerHTML = '<p class="vide">Toutes nos dates sont sur la page <a href="agenda/">L\'agenda</a>.</p>';
+  });
+
+  /* Teaser : YouTube ne se charge qu'au clic */
+  var vid = document.getElementById("vid");
+  vid.querySelector("button").addEventListener("click", function () {
+    if (window.LSG_PLAYER) window.LSG_PLAYER.pause();
+    vid.innerHTML = '<iframe src="https://www.youtube-nocookie.com/embed/WP6VZhGppPw?autoplay=1&rel=0" title="Teaser LookSeeGo 2024 (vidéo YouTube)" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen></iframe>';
+    var f = vid.querySelector("iframe"); if (f) f.focus();
+  });
+})();
+</script>
+</body>
+</html>

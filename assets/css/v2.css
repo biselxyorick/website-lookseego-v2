@@ -1,7 +1,7 @@
 /* =========================================================
    LookSeeGo v2 « Rouge » · système de design
    La forme de QoQa, la couleur de Stubete Gäng.
-   Polices : Fredoka (titres) · Barlow (texte) · Zilla Slab italic (tampons)
+   Polices : Montserrat Bold (titres, comme le logo) · Barlow (texte) · Zilla Slab italic (tampons)
    ========================================================= */
 
 :root {
@@ -18,7 +18,7 @@
   --ombre-sticker: 6px 6px 0 var(--noir);
   --ombre-petite: 4px 4px 0 var(--noir);
 
-  --f-titre: "Fredoka", ui-rounded, "Arial Rounded MT Bold", "Nunito", system-ui, sans-serif;
+  --f-titre: "Montserrat", "Helvetica Neue", Arial, system-ui, sans-serif;
   --f-texte: "Barlow", system-ui, -apple-system, "Segoe UI", sans-serif;
   --f-tampon: "Zilla Slab", Georgia, "Times New Roman", serif;
 

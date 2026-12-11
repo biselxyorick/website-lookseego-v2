@@ -31,7 +31,7 @@ Ce dépôt (v2) : `/home/claude/website-lookseego-v2/` → publié sur https://b
 **Interdit : le jaune (#FFCC00) de la v1.** Aucune trace.
 
 ## 4. Typographie (Google Fonts uniquement)
-- **Titres : Fredoka** (600 / 700), ronde et joufflue, esprit QoQa. Tailles : H1 clamp(3rem, 9vw, 6.5rem), H2 clamp(2rem, 5vw, 3.5rem). Interlignage serré (0.95–1.05).
+- **Titres : Montserrat** (700 / 800), la police du logo LookSeeGo (décision du groupe, 11.12.2026 : garder la ligne graphique). Ex-Fredoka abandonnée. Tailles : H1 clamp(3rem, 9vw, 6.5rem), H2 clamp(2rem, 5vw, 3.5rem). Interlignage serré (0.95–1.05).
 - **Texte : Barlow** (400 / 500 / 700), 17–18 px, interligne 1.6.
 - **Touches « tampon » facultatives : Zilla Slab italic 600** pour petits surtitres, dates, étiquettes (clin d'œil Stubete). Maximum 3 familles en tout.
 
